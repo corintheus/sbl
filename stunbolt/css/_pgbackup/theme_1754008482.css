@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css?family=Josefin+Sans:200,300,400,500,600,700|Josefin+Sans:200,300,400,500,600,700|Josefin+Sans:200,300,400,500,600,700|Josefin+Sans:200,300,400,500,600,700|Josefin+Sans:200,300,400,500,600,700|Josefin+Sans:200,300,400,500,600,700|Josefin+Sans:200,300,400,500,600,700&display=swap');
+
+
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */html{line-height:1.15;-webkit-text-size-adjust:100%;}body{margin:0;}main{display:block;}h1{font-size:2em;margin:.67em 0;}hr{box-sizing:content-box;height:0;overflow:visible;}pre{font-family:monospace,monospace;font-size:1em;}a{background-color:transparent;}abbr[title]{border-bottom:none;text-decoration:underline;text-decoration:underline dotted;}b,strong{font-weight:bolder;}code,kbd,samp{font-family:monospace,monospace;font-size:1em;}small{font-size:80%;}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline;}sub{bottom:-.25em;}sup{top:-.5em;}img{border-style:none;}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:1.15;margin:0;}button,input{overflow:visible;}button,select{text-transform:none;}[type=button],[type=reset],[type=submit],button{-webkit-appearance:button;}[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner,button::-moz-focus-inner{border-style:none;padding:0;}[type=button]:-moz-focusring,[type=reset]:-moz-focusring,[type=submit]:-moz-focusring,button:-moz-focusring{outline:1px dotted ButtonText;}fieldset{padding:.35em .75em .625em;}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal;}progress{vertical-align:baseline;}textarea{overflow:auto;}[type=checkbox],[type=radio]{box-sizing:border-box;padding:0;}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto;}[type=search]{-webkit-appearance:textfield;outline-offset:-2px;}[type=search]::-webkit-search-decoration{-webkit-appearance:none;}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit;}details{display:block;}summary{display:list-item;}template{display:none;}[hidden]{display:none;}
+                    
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+:root {
+    --primary: #3e007f;
+    --secondary: #0a016a;
+    --color3: #553371;
+    --color4: #424798;
+    --white: white;
+    --light: #dcdcdc;
+    --dark: #000000;
+}
+body {
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: lighter;
+    color: var(--white);
+}
+p, li {
+    text-shadow: 0.03em 0.05em 0.05em rgba(0, 0, 0, 0.3);
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: lighter;
+    color: var(--white);
+    text-shadow: 0.03em 0.05em 0.05em rgba(0, 0, 0, 0.3);
+}
+h1 {
+    font-family: 'Josefin Sans', sans-serif !important;
+    font-weight: lighter !important;
+    color: var(--white) !important;
+    text-shadow: 0.03em 0.05em 0.05em rgba(0, 0, 0, 0.3);
+}
+h2 {
+    font-family: 'Josefin Sans', sans-serif !important;
+    font-weight: lighter !important;
+    color: var(--white) !important;
+    text-shadow: 0.03em 0.05em 0.05em rgba(0, 0, 0, 0.3);
+}
+h3 {
+    font-family: 'Josefin Sans', sans-serif !important;
+    font-weight: normal !important;
+    color: var(--white) !important;
+    text-shadow: 0.03em 0.05em 0.05em rgba(0, 0, 0, 0.3);
+}
+h4 {
+    font-family: 'Josefin Sans', sans-serif !important;
+    font-weight: lighter !important;
+    color: var(--white) !important;
+    text-shadow: 0.03em 0.05em 0.05em rgba(0, 0, 0, 0.3);
+}
+h5 {
+    font-family: 'Josefin Sans', sans-serif !important;
+    font-weight: lighter !important;
+    color: var(--white) !important;
+    text-shadow: 0.03em 0.05em 0.05em rgba(0, 0, 0, 0.3);
+}
+body {
+    background-color: var(--dark);            
+}
+
+body {
+    z-index: 0;
+}
+
+body:before {
+    background-image: url(../assets/wp.jpg)!important;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    content: ' ';
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+    position: fixed;
+    filter: blur(0px) brightness(80%) contrast(140%) saturate(200%);
+}
+@media (max-width: 767px) {
+    body:before {                            
+        background-image: url(../assets/wpmo.jpg)!important;   
+    }                             
+}
+@media (min-width: 1440px), (min-width: 992px) and (-webkit-min-device-pixel-ratio: 2), (min-width: 992px) and (min-resolution: 192dpi) {
+    body:before {                        
+        background-image: url(../assets/wp.jpg)!important;         
+    }                           
+}
+body, html {
+    min-height: 100vh;
+}
+
+.fade-in, .fade-in-up, .slide-in-left, .slide-in-right {
+  opacity: 0;
+  transition: opacity 3s ease, transform 2s ease;
+}
+.slide-in-left {
+  transform: translateX(-30px);
+}
+.slide-in-right {
+  transform: translateX(30px);
+}
+.fade-in-up {
+  transform: translateY(30px);                                                                                                                                                                                                                             
+}
+.fade-in.visible, .fade-in-up.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+.slide-in-left.visible, .slide-in-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.stagger-1 {
+  transition-delay: 0.2s;
+}
+.stagger-2 {
+  transition-delay: 0.4s;
+}
+.stagger-3 {
+  transition-delay: 0.6s;
+}
+.stagger-4 {
+  transition-delay: 0.8s;
+}
+.stagger-5 {
+  transition-delay: 1.0s;
+}
+.stagger-6 {
+  transition-delay: 1.2s;
+}
+.stagger-7 {
+  transition-delay: 1.4s;
+}
+.stagger-8 {
+  transition-delay: 1.6s;
+}
+.stagger-9 {
+  transition-delay: 1.8s;
+} 
+         #submitMessage {
+  opacity: 0;
+  transition: opacity 4s ease-in-out;
+}
+#submitMessage.show {
+  opacity: 1;
+} 
+         body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(to bottom, #e0eafc, #cfdef3); 
+}
+
+.spacer {
+  height: 100vh;
+}
+
+
+.reveal-box {
+  width: 80%;
+  max-height: 100px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 0%);
+  mask-image: linear-gradient(to right, transparent 0%, black 0%);
+  -webkit-mask-size: 200% 100%;
+  mask-size: 200% 100%;
+  -webkit-mask-position: left;
+  mask-position: left;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  transition: -webkit-mask-position 1s ease-out;
+  transition: mask-position 1s ease-out;
+}
+
+.reveal-box.revealed {
+  -webkit-mask-position: right;
+  mask-position: right;
+} 
+         .selected-element {
+  height: calc(100% + 15px) !important;
+  min-height: calc(100% + 15px) !important;
+  animation: none !important;
+  transition: opacity 0.3s ease !important;
+} 
+
+        .fade-in-down {
+            opacity: 0;                                                                                                                                      
+            transform: translateY(-80px);                                                                                                                                  
+            transition: opacity 03s ease-out, transform 3s ease-out;                                                                                                                                    
+}
+
+        .fade-in-down.visible {
+            opacity: 1;                                                                                                                                 
+            transform: translateY(0);                                                                                                                                 
+            animation: fadeInDown 1s ease-out forwards;                                                                                                                                
+}
+
+ 
+        @keyframes fadeInDown {
+            from {
+                        opacity: 0;                        transform: translateY(-80px);                                                                                                                                     
+            }
+            to {
+                        opacity: 1;                        transform: translateY(0);                                                                                                                                      
+            }
+} 
+         #submitMessage.show {
+  animation: fadeInScale 0.5s ease forwards;
+}
+@keyframes fadeInScale {
+  from {
+    opacity: 0;    transform: translate(-50%, -50%) scale(0.95);
+  }
+  to {
+    opacity: 1;    transform: translate(-50%, -50%) scale(1);
+  }
+} 
+         #faqAccordionLeft *, #faqAccordionRight * {
+  font-family: 'Josefin Sans', sans-serif;
+  color: #000000 !important;
+} 
+         .parallax-section {
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+  color: rgb(0, 0, 0);
+} 
+         .scroll-color-img {
+  position: relative;                        
+  display: inline-block;                     
+  overflow: hidden;                     
+  width: 100%;                        
+  height: auto;
+}
+
+.scroll-color-img .grayscale {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: grayscale(100%);
+  -webkit-filter: grayscale(100%);                                 
+}
+
+.scroll-color-img .color {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  clip-path: circle(0% at 50% 50%);                                  
+  -webkit-clip-path: circle(0% at 50% 50%);                         
+  transition: clip-path 5s ease, -webkit-clip-path 5s ease;                            
+  will-change: clip-path;                                    
+  backface-visibility: hidden;                                 
+}
+
+.scroll-color-img.visible .color {
+  clip-path: circle(71% at 50% 50%);                             
+  -webkit-clip-path: circle(71% at 50% 50%);
+} 
+
+.animated-element {
+  overflow: hidden;
+}
